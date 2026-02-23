@@ -1,0 +1,7 @@
+[
+  {"id":1,"name":"AI Course","features":[1,0,1,0,1]},
+  {"id":2,"name":"Web Development","features":[0,1,1,0,0]},
+  {"id":3,"name":"Cloud Architecture","features":[0,0,1,1,1]},
+  {"id":4,"name":"Machine Learning Advanced","features":[1,0,1,0,1]},
+  {"id":5,"name":"DevOps Fundamentals","features":[0,1,0,1,1]}
+]
